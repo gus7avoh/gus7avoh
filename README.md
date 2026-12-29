@@ -41,6 +41,7 @@ Olá, eu sou o Gustavo! Sou estudante de Ciência da Computação e desenvolvo s
 
 <p>
   <img src="assets/icons/python.svg" width="48" height="48" alt="Python" title="Python">
+  <img src="assets/icons/php.svg" width="48" height="48" alt="PHP" title="PHP">
   <img src="assets/icons/typescript.svg" width="48" height="48" alt="TypeScript" title="TypeScript">
   <img src="assets/icons/javascript.svg" width="48" height="48" alt="JavaScript" title="JavaScript">
   <img src="assets/icons/java.svg" width="48" height="48" alt="Java" title="Java">
@@ -61,6 +62,7 @@ Olá, eu sou o Gustavo! Sou estudante de Ciência da Computação e desenvolvo s
 
 <p>
   <img src="assets/icons/fastapi.svg" width="48" height="48" alt="FastAPI" title="FastAPI">
+  <img src="assets/icons/postgresql.svg" width="48" height="48" alt="PostgreSQL" title="PostgreSQL">
   <img src="assets/icons/redis.svg" width="48" height="48" alt="Redis" title="Redis">
   <img src="assets/icons/mysql.svg" width="48" height="48" alt="MySQL" title="MySQL">
   <img src="assets/icons/sqlite.svg" width="48" height="48" alt="SQLite" title="SQLite">
@@ -80,6 +82,7 @@ Olá, eu sou o Gustavo! Sou estudante de Ciência da Computação e desenvolvo s
 
 <p>
   <img src="assets/icons/docker.svg" width="48" height="48" alt="Docker" title="Docker">
+  <img src="assets/icons/amazon-s3.svg" width="48" height="48" alt="Amazon S3" title="Amazon S3">
   <img src="assets/icons/git.svg" width="48" height="48" alt="Git" title="Git">
   <img src="assets/icons/github.svg" width="48" height="48" alt="GitHub" title="GitHub">
   <img src="assets/icons/github-actions.svg" width="48" height="48" alt="GitHub Actions" title="GitHub Actions">
